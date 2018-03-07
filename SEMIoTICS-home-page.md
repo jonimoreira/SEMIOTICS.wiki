@@ -15,25 +15,22 @@ Other projects worth mentioning are (1) the “Open architecture for Accessible 
 We also identified a historical trend to increasingly use social media for brokering early warnings. This trend started to be popular from 2010 and numerous efforts have been made for diverse types of emergencies, especially for epidemiological intelligence. [10] focuses on the interoperation level, type of interoperation and organizational/legal issues of Tweeter-based EWS, emphasizing the need for technical (syntactical) interoperability. It concludes that the extraction of meaningful information for emergency response is the main challenge, where labeling tweets plays a major role, bearing resemblance to ontology annotation. 
 
 ## References 
-[1] Wieringa, R., Design Science Methodology for Information Systems and Software Engineering. Springer Berlin Heidelberg, 2014.
-[2] Kitchenham, B. and S. Charters, Guidelines for performing Systematic Literature Reviews in Software Engineering. Engineering, 2007.
-[3] UN, Global Survey of Early Warning Systems: An assessment of capacities, gaps and opportunities toward building a comprehensive global early warning system for all natural hazards. 2006, United Nations report.
-[4] UNEP, Early warning systems: State-of-art analysis and future directions. 2012, 
-[5] WHO, Early detection, assessment and response to acute public health events: Implementation of Early Warning and Response with a focus on Event-Based Surveillance. 2014, 
-[6] Orford, R., et al., EU alerting and reporting systems for potential chemical public health threats and hazards. Environment International, 2014.
-[7] Wächter, J. and T. Usländer, The Role of Information and Communication Technology in the Development of Early Warning Systems for Geological Disasters: The Tsunami Show Case, in Early Warning for Geological Disasters: Scientific Methods and Current Practice. 2014.
-[8] Poslad, S., et al., A Semantic IoT Early Warning System for Natural Environment Crisis Management. IEEE Transactions on Emerging Topics in Computing, 2015.
-[9] Benaben, F., et al., Supporting interoperability of collaborative networks through engineering of a service-based Mediation Information System (MISE 2.0). Enterprise Information Systems, Taylor \& Francis: STM, Behavioural Science and Public Health Titles, 2015.
-[10] Landwehr, P.M., et al., Using tweets to support disaster planning, warning and response. Safety Science, 2016.
-[11] Waidyanatha, N., Towards a typology of integrated functional early warning systems. International Journal of Critical Infrastructures, 2010.
-[12] Lendholt, M. and M. Hammitzsch, Towards an Integrated Information Logistics for Multi Hazard Early Warning Systems. The Open Environmental Engineering Journal 2012.
-[13] Keeney, J.H., S. Buan, and L. Diamond, Multi-Hazard Early Warning System of the United States National Weather Service, in Institutional Partnerships in Multi-Hazard Early Warning Systems: A Compilation of Seven National Good Practices and Guiding Principles. 2012.
-[14] Božić, B., et al. Requirements Engineering for Semantic Sensors in Crisis and Disaster Management. in Environmental Software Systems. Infrastructures, Services and Applications. 2015.
-[15] Zambrano, A.M., et al. Sensor Web Enablement applied to an earthquake early warning system. in International Conference on Internet and Distributed Computing Systems (IDCS). 2015.
-[16] Alamdar, F., M. Kalantari, and A. Rajabifard, Towards multi-agency sensor information integration for disaster management. Computers, Environment and Urban Systems, 2016.
-[17] Othman, S.H. and G. Beydoun, A metamodel-based knowledge sharing system for disaster management. Expert Systems with Applications, 2016.
-[18] Scherp, A., et al., A core ontology on events for representing occurrences in the real world. Multimedia Tools and Applications, 2012.
-[19] Middleton, S., et al., The seven main challenges of an early warning system architecture, in Information Systems for Crisis Response and Management (ISCRAM). 2013.
-
-
-
+* [1] Wieringa, R., Design Science Methodology for Information Systems and Software Engineering. Springer Berlin Heidelberg, 2014.
+* [2] Kitchenham, B. and S. Charters, Guidelines for performing Systematic Literature Reviews in Software Engineering. Engineering, 2007.
+* [3] UN, Global Survey of Early Warning Systems: An assessment of capacities, gaps and opportunities toward building a comprehensive global early warning system for all natural hazards. 2006, United Nations report.
+* [4] UNEP, Early warning systems: State-of-art analysis and future directions. 2012, 
+* [5] WHO, Early detection, assessment and response to acute public health events: Implementation of Early Warning and Response with a focus on Event-Based Surveillance. 2014, 
+* [6] Orford, R., et al., EU alerting and reporting systems for potential chemical public health threats and hazards. Environment International, 2014.
+* [7] Wächter, J. and T. Usländer, The Role of Information and Communication Technology in the Development of Early Warning Systems for Geological Disasters: The Tsunami Show Case, in Early Warning for Geological Disasters: Scientific Methods and Current Practice. 2014.
+* [8] Poslad, S., et al., A Semantic IoT Early Warning System for Natural Environment Crisis Management. IEEE Transactions on Emerging Topics in Computing, 2015.
+* [9] Benaben, F., et al., Supporting interoperability of collaborative networks through engineering of a service-based Mediation Information System (MISE 2.0). Enterprise Information Systems, Taylor \& Francis: STM, Behavioural Science and Public Health Titles, 2015.
+* [10] Landwehr, P.M., et al., Using tweets to support disaster planning, warning and response. Safety Science, 2016.
+* [11] Waidyanatha, N., Towards a typology of integrated functional early warning systems. International Journal of Critical Infrastructures, 2010.
+* [12] Lendholt, M. and M. Hammitzsch, Towards an Integrated Information Logistics for Multi Hazard Early Warning Systems. The Open Environmental Engineering Journal 2012.
+* [13] Keeney, J.H., S. Buan, and L. Diamond, Multi-Hazard Early Warning System of the United States National Weather Service, in Institutional Partnerships in Multi-Hazard Early Warning Systems: A Compilation of Seven National Good Practices and Guiding Principles. 2012.
+* [14] Božić, B., et al. Requirements Engineering for Semantic Sensors in Crisis and Disaster Management. in Environmental Software Systems. Infrastructures, Services and Applications. 2015.
+* [15] Zambrano, A.M., et al. Sensor Web Enablement applied to an earthquake early warning system. in International Conference on Internet and Distributed Computing Systems (IDCS). 2015.
+* [16] Alamdar, F., M. Kalantari, and A. Rajabifard, Towards multi-agency sensor information integration for disaster management. Computers, Environment and Urban Systems, 2016.
+* [17] Othman, S.H. and G. Beydoun, A metamodel-based knowledge sharing system for disaster management. Expert Systems with Applications, 2016.
+* [18] Scherp, A., et al., A core ontology on events for representing occurrences in the real world. Multimedia Tools and Applications, 2012.
+* [19] Middleton, S., et al., The seven main challenges of an early warning system architecture, in Information Systems for Crisis Response and Management (ISCRAM). 2013.
